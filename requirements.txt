@@ -1,0 +1,5 @@
+customtkinter==6.0.0
+darkdetect==0.8.0
+packaging==26.4
+SQLAlchemy==2.1.10
+typing_extensions==4.16.0

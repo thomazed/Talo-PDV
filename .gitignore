@@ -1,0 +1,31 @@
+# Ambiente virtual
+venv/
+.venv/
+env/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Banco de dados local (SQLite e arquivos do modo WAL)
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Segredos e configurações locais (Tailscale, senhas do PostgreSQL)
+.env
+.env.local
+
+# Logs e arquivos temporários
+*.log
+a.txt
+
+# Editores / IDEs e Sistema Operacional
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
